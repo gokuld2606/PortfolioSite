@@ -1,0 +1,111 @@
+@import "tailwindcss";
+
+:root {
+  --bg-canvas: #FAF7F2;
+  --bg-surface: #FFFFFF;
+  --bg-elevated: #FFFDF9;
+  --bg-tint: #F3EDE3;
+  --bg-wash-1: rgba(217, 93, 57, 0.10);
+  --bg-wash-2: rgba(45, 106, 79, 0.10);
+  --ink-primary: #111214;
+  --ink-secondary: #2B2D33;
+  --ink-muted: #575B66;
+  --border-subtle: rgba(17, 18, 20, 0.10);
+  --border-strong: rgba(17, 18, 20, 0.22);
+  --accent-primary: #D95D39;
+  --accent-secondary: #2D6A4F;
+  --accent-soft: rgba(217, 93, 57, 0.12);
+  --accent-soft-2: rgba(45, 106, 79, 0.12);
+  --art-stroke: #1C1B1A;
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    min-height: 100%;
+  }
+
+  body {
+    font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    background-color: var(--bg-canvas);
+    color: var(--ink-primary);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    transition: background-color 360ms ease, color 280ms ease;
+    overflow-x: hidden;
+  }
+}
+
+.font-serif-editorial {
+  font-family: 'Instrument Serif', Georgia, serif;
+}
+
+.font-mono-code {
+  font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+}
+
+/* Subtle architectural drafting-paper dot grid */
+.bg-drafting-grid {
+  background-image: radial-gradient(var(--border-strong) 1px, transparent 1px);
+  background-size: 22px 22px;
+}
+
+/* Smooth view entrance when switching nav sections */
+@keyframes viewEnter {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-view-enter {
+  animation: viewEnter 340ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+@keyframes floatSlow {
+  0%, 100% {
+    transform: translateY(0px) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-6px) rotate(1.5deg);
+  }
+}
+
+.animate-float-slow {
+  animation: floatSlow 7s ease-in-out infinite;
+}
+
+/* Theme transition on interactive cards & surfaces */
+.themed-surface {
+  background-color: var(--bg-surface);
+  border-color: var(--border-subtle);
+  color: var(--ink-primary);
+  transition:
+    background-color 340ms ease,
+    border-color 300ms ease,
+    color 260ms ease,
+    transform 220ms ease,
+    box-shadow 220ms ease;
+}
+
+.themed-surface:hover {
+  border-color: var(--border-strong);
+}
+
+/* Custom sleek scrollbar */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--border-strong);
+  border-radius: 9999px;
+}

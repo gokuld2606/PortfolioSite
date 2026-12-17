@@ -1,0 +1,168 @@
+{
+  "profile": {
+    "name": "Gokul D",
+    "headline": "Full Stack Developer & AI/ML Engineer",
+    "tagline": "Building production-grade backends, clean APIs, and intelligent edge-cloud products.",
+    "bio": "Final-year B.Tech CSE (AI & ML) student with a 9.0 CGPA, seeking a Full Stack Developer role with a strong backend focus. Experienced in building production-grade applications and APIs using Python, FastAPI, Django, Node.js, Express, and PostgreSQL. Passionate about shipping real products and writing clean, scalable code.",
+    "location": "Tirupati, AP",
+    "email": "gokuld2606@gmail.com",
+    "phone": "7989981826",
+    "linkedin": "https://www.linkedin.com",
+    "github": "https://github.com",
+    "photoUrl": "",
+    "resumeUrl": "",
+    "availability": "Open to Full Stack & Backend Roles"
+  },
+  "skills": [
+    {
+      "id": "skill-languages",
+      "category": "Languages",
+      "description": "Core programming and database query languages",
+      "items": ["Python", "Java", "SQL", "TypeScript"]
+    },
+    {
+      "id": "skill-backend",
+      "category": "Backend & APIs",
+      "description": "Scalable REST services, ORMs, and server architecture",
+      "items": ["FastAPI", "Django", "Node.js", "Express.js", "REST APIs", "Prisma ORM"]
+    },
+    {
+      "id": "skill-databases",
+      "category": "Databases",
+      "description": "Relational modeling and document storage",
+      "items": ["PostgreSQL", "MongoDB", "NeonDB"]
+    },
+    {
+      "id": "skill-frontend",
+      "category": "Frontend",
+      "description": "Modern reactive interfaces and responsive UI systems",
+      "items": ["React", "Next.js", "Tailwind CSS", "HTML/CSS", "React Leaflet"]
+    },
+    {
+      "id": "skill-tools",
+      "category": "AI, Edge & Platforms",
+      "description": "ML inference, mobile integration, and shipping tools",
+      "items": ["Ultralytics YOLO", "TensorFlow Lite", "Android Studio", "Git", "GitHub", "Docker", "Postman", "Vercel", "VS Code"]
+    }
+  ],
+  "projects": [
+    {
+      "id": "proj-road-damage",
+      "title": "Uncertainty-Aware Explainable AI Framework for Road Damage Detection & Severity Assessment",
+      "period": "Oct 2026 – Present",
+      "role": "Lead Full Stack & Edge-AI Architect",
+      "summary": "Hybrid Edge-Cloud geospatial inspection platform pairing an on-device TFLite Android detector with a FastAPI deep-analysis service and TypeScript/PostgreSQL dispatch dashboard.",
+      "highlights": [
+        "Engineered a full-stack geospatial backend using TypeScript, Express, PostgreSQL (NeonDB), and Prisma v7 to ingest field telemetry, store localized road defects, and prioritize maintenance dispatch, with a React Leaflet dashboard for map-based visualization.",
+        "Architected a hybrid Edge-Cloud road inspection pipeline, pairing an on-device YOLO26n (TFLite) Android app for real-time detection with a cloud FastAPI microservice for deep analysis and severity grading."
+      ],
+      "techStack": [
+        "Python",
+        "FastAPI",
+        "TypeScript",
+        "Node.js",
+        "Express",
+        "PostgreSQL (NeonDB)",
+        "Prisma v7",
+        "React",
+        "React Leaflet",
+        "Ultralytics YOLO",
+        "TensorFlow Lite",
+        "Android Studio"
+      ],
+      "category": "AI & Full Stack",
+      "featured": true
+    },
+    {
+      "id": "proj-restaurant",
+      "title": "Restaurant Ordering & Management System",
+      "period": "2024 – 2025",
+      "role": "Full Stack Developer",
+      "summary": "End-to-end digital dining and operations suite with QR code menus, live kitchen/admin order tracking, role-based access control, and Android companion support.",
+      "highlights": [
+        "Built a full-stack restaurant platform with real-time order management, QR code menu, and a customer-facing ordering flow.",
+        "Implemented authentication with role-based access control for admin and staff; deployed on Vercel.",
+        "Designed an admin dashboard for live order tracking, menu management, and revenue overview."
+      ],
+      "techStack": ["Next.js 14", "TypeScript", "Tailwind CSS", "Android app", "PostgreSQL", "Vercel"],
+      "category": "Full Stack",
+      "featured": true
+    }
+  ],
+  "experience": [
+    {
+      "id": "exp-blackbucks",
+      "organization": "Blackbucks Education Pvt. Ltd.",
+      "role": "Artificial Intelligence & ML Engineer Intern",
+      "period": "Jun 2026 – Jul 2026",
+      "mode": "12-Week Short-Term Internship",
+      "association": "In association with APSCHE",
+      "highlights": [
+        "Completed a 12-week short-term internship in AI and ML Engineering, conducted under the guidelines of the Andhra Pradesh State Council of Higher Education (APSCHE).",
+        "Participated in structured training sessions, practical assignments, and project-based learning focused on industry-relevant skills."
+      ],
+      "certificateId": "BBEDP2026SIP00196",
+      "issuedDate": "4 August 2026"
+    },
+    {
+      "id": "exp-smartbridge",
+      "organization": "SmartBridge Educational Services Pvt. Ltd.",
+      "role": "Data Analytics Intern",
+      "period": "May 2025 – Jul 2025",
+      "mode": "Virtual (2 Months)",
+      "association": "In collaboration with APSCHE",
+      "highlights": [
+        "Completed a 2-month Data Analytics internship certified by APSCHE.",
+        "Built interactive dashboards and reports from real-world datasets for business decision-making."
+      ],
+      "certificateId": "EXT-APSCHE_DA-58194",
+      "issuedDate": "21 July 2025"
+    }
+  ],
+  "education": [
+    {
+      "id": "edu-sistk",
+      "institution": "Siddhartha Institute of Science and Technology (Autonomous), Puttur",
+      "degree": "B.Tech – Computer Science & Engineering (AI & ML)",
+      "period": "2023 – 2027",
+      "score": "CGPA: 9.00",
+      "location": "Tirupati, AP"
+    },
+    {
+      "id": "edu-chinmaya",
+      "institution": "Chinmaya Vidyalaya, Tirupati",
+      "degree": "Senior Secondary Education (Class XII)",
+      "period": "2021 – 2023",
+      "score": "Class XII",
+      "location": "Tirupati, AP"
+    }
+  ],
+  "certifications": [
+    {
+      "id": "cert-blackbucks",
+      "title": "Artificial Intelligence & ML Engineering Internship",
+      "issuer": "Blackbucks Education Pvt. Ltd. & APSCHE",
+      "credentialId": "BBEDP2026SIP00196",
+      "issuedDate": "4 August 2026",
+      "category": "AI & Machine Learning"
+    },
+    {
+      "id": "cert-smartbridge",
+      "title": "Data Analytics Internship Certification",
+      "issuer": "SmartBridge Educational Services Pvt. Ltd. & APSCHE",
+      "credentialId": "EXT-APSCHE_DA-58194",
+      "issuedDate": "21 July 2025",
+      "category": "Data Analytics"
+    }
+  ],
+  "achievements": [
+    {
+      "id": "ach-cgpa",
+      "title": "9.00 CGPA Academic Excellence",
+      "date": "2023 – Present",
+      "issuer": "Siddhartha Institute of Science and Technology (Autonomous)",
+      "description": "Maintained a 9.00 CGPA across B.Tech Computer Science & Engineering (AI & ML) coursework while shipping production full-stack and edge-AI systems.",
+      "badge": "Academic Honor"
+    }
+  ]
+}
